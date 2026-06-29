@@ -1,0 +1,22 @@
+# Telegram channel monitor configuration.
+#
+# channels: list of channels to watch. Each entry is either:
+#   - a username/link  (e.g. "@somechannel" or "somechannel")
+#   - a numeric channel id (e.g. -1001234567890)  for private channels without a username
+# You must already be a member of each channel with your user account.
+channels:
+  - -1003134760533      # ⚔️ Market Mercenaries ⚔️ (private channel, no username)
+
+# How many recent messages to pull per channel on each startup (0 = none).
+# Acts as the catch-up window after the collector was offline. Already-seen messages are
+# deduped before any LLM call, so a high value is cheap (only new posts cost tokens).
+backfill_count: 500
+
+# A post is shown as "significant" when the model flags it AND its score >= this threshold.
+significance_threshold: 0.6
+
+# Streamlit feed auto-refresh interval (seconds).
+refresh_seconds: 10
+
+# Max characters to keep in a channel's rolling digest before the model is asked to compress.
+digest_max_chars: 4000

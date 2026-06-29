@@ -1,0 +1,6 @@
+telethon>=1.36
+openai>=1.40
+streamlit>=1.36
+streamlit-autorefresh>=1.0.1
+python-dotenv>=1.0
+pyyaml>=6.0

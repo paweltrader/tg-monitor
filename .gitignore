@@ -1,0 +1,37 @@
+# Secrets and credentials
+.env
+
+# Telegram session files (contain your auth token — never commit)
+*.session
+*.session-journal
+
+# Runtime data (DB, session)
+data/
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Testing
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
